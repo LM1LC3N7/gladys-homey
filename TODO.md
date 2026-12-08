@@ -68,6 +68,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; https://homey.app/en-ca/press/ (Media Kit, files free to use for publications; no terms against logos found); logo from the site (https://homey.app/img/pages/home/homey.png, 96x96, the largest size on the site, copied as is to assets/logo.png); holder read in the footer: Copyright © 2026 Athom B.V.
+
 - **Guarded commands** (2026-10-17, Louis's rule): unlocking (`locked` = 0),
   and the switch, brightness, cover and button commands of the Homey classes
   (or virtual classes) `garagedoor`, `watervalve` / `sprinkler` / `faucet`,

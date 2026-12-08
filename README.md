@@ -116,5 +116,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Homey is a trademark of Athom B.V.; this project is not affiliated
-with Athom.
+Apache-2.0.
+
+Homey and its logo are trademarks of Athom B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Athom B.V.

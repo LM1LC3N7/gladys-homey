@@ -152,5 +152,6 @@ The logs of the integration (Gladys, integration page) give the details.
 
 Everything stays on your local network: the integration only talks to your
 Homey, over its local API. The API key is stored as a secret by Gladys and
-never written to the logs. Homey is a trademark of Athom B.V.; this integration
-is not affiliated with Athom.
+never written to the logs.
+
+Homey and its logo are trademarks of Athom B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Athom B.V.

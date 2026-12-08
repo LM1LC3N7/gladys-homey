@@ -166,5 +166,6 @@ détail.
 
 Tout reste sur votre réseau local : l'intégration ne parle qu'à votre Homey,
 par son API locale. La clé d'API est stockée comme secret par Gladys et jamais
-écrite dans les journaux. Homey est une marque d'Athom B.V. ; cette
-intégration n'a aucun lien avec Athom.
+écrite dans les journaux.
+
+Homey et son logo sont des marques d'Athom B.V. Cette intégration est non officielle, sans lien avec Athom B.V. ni approuvée par Athom B.V.
